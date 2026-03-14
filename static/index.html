@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTTP Геокодер</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>🌍 Сервіс Геокодування</h1>
+        <p>Введіть назву населеного пункту або координати (наприклад: <i>13,37</i> або <i>Жмеринка</i>)</p>
+    </header>
+
+    <main>
+        <form id="geocode-form" novalidate>
+            <div class="input-group">
+                <input type="text" id="query-input" placeholder="Ваш запит..." autocomplete="off">
+                <button type="submit" id="submit-btn">Знайти</button>
+            </div>
+            <div id="error-message" class="error-message"></div>
+        </form>
+
+        <div id="result-card" class="result-card hidden">
+            <h2>Результат пошуку:</h2>
+            <div class="result-grid">
+                <div class="label">Запит:</div>
+                <div class="value" id="res-query"></div>
+
+                <div class="label">Адреса:</div>
+                <div class="value" id="res-address"></div>
+
+                <div class="label">Широта:</div>
+                <div class="value" id="res-lat"></div>
+
+                <div class="label">Довгота:</div>
+                <div class="value" id="res-lng"></div>
+
+                <div class="label">Карта:</div>
+                <div class="value">
+                    <a id="res-map" href="#" target="_blank" rel="noopener noreferrer">Відкрити в Google Maps</a>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
